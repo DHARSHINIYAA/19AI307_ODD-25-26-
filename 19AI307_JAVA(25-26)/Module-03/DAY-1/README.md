@@ -52,8 +52,8 @@ To build an inheritance-based Java program that calculates the final price of go
 
 ```
 Program to implement a Inheritance and Aggregation using Java
-## Developed by: DHARSHINIYAA KS
-## RegisterNumber: 212223100004
+Developed by: DHARSHINIYAA KS
+RegisterNumber: 212223100004
 ```
 
 ## SOURCE CODE:
