@@ -101,8 +101,7 @@ public class Main {
     }
 }
 
-
----
+```
 
 
 
@@ -118,8 +117,8 @@ Java Basics
 TechWorld uploaded: Java Basics
 Hari received notification: TechWorld uploaded Java Basics
 Priya received notification: TechWorld uploaded Java Basics
-
 ```
+
 ## RESULT:
 
 Thus, the Java program to demonstrate the **Behavioral Design Pattern (Observer Pattern)** was executed successfully and the output was verified.
