@@ -31,13 +31,14 @@ To write a Java program to demonstrate the **Observer Pattern**, where multiple 
 
 ## PROGRAM:
 
-```java
-/*
+```
+
 Program to implement Behaviour Pattern using Java (Observer Pattern)
 Developed by: DHARSHINIYAA KS
 Register Number: 212223100004
-*/
-
+```
+## SOURCE CODE:
+```
 import java.util.*;
 
 interface Observer {
@@ -99,25 +100,12 @@ public class Main {
         channel.uploadVideo(videoTitle);
     }
 }
-```
+
 
 ---
 
-## SOURCE CODE:
 
-Compile the program using
 
-```
-javac Main.java
-```
-
-Run the program using
-
-```
-java Main
-```
-
----
 
 ## OUTPUT:
 
